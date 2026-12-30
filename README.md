@@ -1,31 +1,24 @@
-# Hi, I'm Teja 👋
+<img src="./assets/banner.svg" width="100%" alt="Teja S, Senior Software Engineer. React, Next.js, TypeScript and Python." />
 
-**Senior Software Engineer | React, Next.js, TypeScript, Python**
+<p align="center">
+  <a href="https://tejadev.com"><img src="./assets/portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/teja-s-945998245/"><img src="./assets/linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:tejaspvg@gmail.com"><img src="./assets/email.svg" height="44" alt="Email me" /></a>
+</p>
 
-I build fast web products, from full UI rebuilds to e-commerce apps and CRM integrations. I also work on the Python backend, so I can take a feature from idea to release.
+Hi, I'm Teja 👋 I build fast web products, from full UI rebuilds to e-commerce apps and CRM integrations. I also work on the Python backend, so I can take a feature from idea to release.
 
-[Portfolio](https://tejadev.com) · [LinkedIn](https://www.linkedin.com/in/teja-s-945998245/) · [Email](mailto:tejaspvg@gmail.com)
+## Where I've worked
 
-### What I've worked on
+| Company | What I did |
+|:--|:--|
+| **Flowcart** | Led the product UI revamp and cut build size by 40%. Solely built the Shopify storefront widget and the Zoho CRM and Gorgias integrations. |
+| **Yapsody** | Built an event discovery platform in Next.js and TypeScript, and led 2 junior developers. |
+| **Riyalto** | Rebuilt the frontend of a B2B jewelry platform in React, TypeScript and GraphQL. |
+| **SignalX** | Sole frontend developer, building analytics dashboards for enterprise clients. |
 
-- **Flowcart:** led the product UI revamp, cut build size by 40%, and solely built a Shopify storefront widget and the Zoho CRM and Gorgias integrations
-- **Yapsody:** built an event discovery platform in Next.js and TypeScript, and led 2 junior developers
-- **Riyalto:** rebuilt the frontend of a B2B jewelry platform in React, TypeScript and GraphQL
-- **SignalX:** sole frontend developer, building analytics dashboards for enterprise clients
+## Tools I use
 
-Most of my work is in private company repositories, so what you see here is what I build and learn in my own time.
+<img src="./assets/stack.svg" width="100%" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, Vite, Python, Node.js, Express, PostgreSQL, MongoDB, Shopify, Zoho CRM, Gorgias, REST, GraphQL, Git, Docker, AWS, Claude Code" />
 
-### Projects
-
-- [**cli-code-agent**](https://github.com/Teja-s-au6/cli-code-agent): a command-line AI agent in Python that reads, edits and runs code
-- [**python-static-site-builder**](https://github.com/Teja-s-au6/python-static-site-builder): turns Markdown into a static website, with no external libraries ([live demo](https://teja-s-au6.github.io/python-static-site-builder/))
-
-### Tools I use
-
-**Frontend:** React, Next.js, TypeScript, JavaScript, Redux Toolkit, Tailwind CSS, Vite  
-**Backend:** Python, Node.js, Express, PostgreSQL, MongoDB  
-**Integrations:** Shopify, Zoho CRM, Gorgias, REST, GraphQL
-
----
-
-Open to remote senior frontend and AI engineering roles. The best way to reach me is [email](mailto:tejaspvg@gmail.com).
+<p align="center"><b>Open to remote senior frontend and AI engineering roles.</b></p>
